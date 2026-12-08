@@ -1,0 +1,260 @@
+*
+{
+    padding: 0;
+    margin: 0;
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+body{
+        background-color: #f4f5fa;
+}
+body::selection{
+    background-color: #a78bfa;
+    color: #f4f5fa;
+}
+nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #17152c;
+  padding: 30px 50px;
+
+}
+.brand{
+    color: #a78bfa;
+    font-size: 30px;
+    font-weight: bold;
+}
+.brand::before{
+    content: "CSS";
+    color: white;
+}
+.menu-list{
+    display: flex;
+    list-style: none;
+gap: 20px;
+}
+
+.menu-list a{
+    text-decoration: none;
+    color: white;
+    position: relative;
+}
+
+.menu-list a::after{
+content:"";
+width: 0;
+height: 2px;
+border-radius:20px;
+background: #a78bfa;
+position:absolute;
+left: 0;
+top: 20px;
+}
+.menu-list a:hover::after{
+width: 100%;
+}
+.banner{
+        background: linear-gradient(120deg, #29204d, #6941c6);
+        color: white;
+        padding: 80px;
+        text-align: center;
+}
+.banner h1{
+font-size: 60px;
+}
+.banner h1::after{
+    content: " CSS";
+    color:#a78bfa;
+}
+.banner p{
+    line-height: 30px;
+}
+.banner button{
+    background-color:#a78bfa;
+    color: #17152c;
+    font-size: 18px;
+    margin-top: 30px;
+    border: none;
+    border-radius: 5px;
+    padding: 10px 20px;
+    box-shadow:5px 8px 30px black;
+}
+.banner button:hover{
+background: white;
+transform: translateY(-7px);
+}
+.showcase{
+    padding: 80px;
+    text-align: center;
+ 
+}
+.showcase h2{
+font-size: 40px;
+margin-top: 100px;
+}
+.showcase h2::before{
+content:"✦ ";
+color: #6941c6;
+}
+.showcase p{
+    margin-top: 20px;
+    color: gray;
+}
+.showcase .card-row{
+display: flex;
+justify-content: space-evenly;
+margin-top: 50px;
+}
+.card{
+background-color: white;
+padding: 30px;
+border-radius: 20px;
+box-shadow: 0px 20px 50px rgb(183, 182, 182);
+position: relative;
+overflow: hidden;
+margin-bottom:100px;
+}
+.card::before{
+ content:"";
+width:0;
+height: 2px;
+border-radius:20px;
+background: #a78bfa;
+position:absolute;
+left: 0;
+top:0;
+}
+.card:hover::before{
+    width:100%;
+    
+}
+.card h4{
+    margin-top: 20px;
+    font-size: 20px;
+}
+.card p{
+line-height: 30px;
+}
+.chip-row{
+    display: flex;
+    justify-content: center;
+    margin: 30px;
+gap: 30px;
+}
+.chip{
+    padding: 20px;
+    border-radius: 10px;
+    width:10%;
+}
+.chip:first-child{
+    background:#ad91ff54;
+  
+}
+.chip:last-child{
+    background:#ff6ec39c;
+  
+}
+.chip:nth-child(2){
+    background:white;
+
+}
+.chip:nth-child(3){
+    background:rgba(121, 205, 138, 0.293);
+
+}
+.chip:hover{
+    border:2px solid #6941c6;
+    transform: translateY(-4px);
+}
+.effect-row{
+    display: flex;
+    margin-top: 50px;
+    justify-content: space-evenly;
+}
+.effect-tile{
+    display: flex;
+    padding: 30px 80px;
+    text-align: center;
+    align-items: center;
+    height: 100px; 
+    border: none;
+    background: linear-gradient(#6941c6,#29204d);
+    border-radius: 30px;
+    position: relative;
+}
+.effect-tile::after{
+    display: flex;
+    align-items: center;
+    border-radius: 30px;
+    content: "Explore More";
+    padding: 30px 80px;
+    align-items: center;
+    height: 100px;
+    position: absolute;
+    left: 0;
+    color: #f4f5fa;
+    font-size: 25px;
+    opacity: 0;
+    background-color: #17152cd1;
+}
+.effect-tile:hover::after{
+    opacity: 1;
+}
+.effect-tile h4{
+    color: white;
+    font-size: 25px;
+}
+.tip-trigger{
+    background-color: #17152c;
+    color: white;
+    padding: 20px;
+    
+    border: none;
+    border-radius: 20px;
+    margin: 100px;
+}
+.tip-wrap{
+    position: relative;
+}
+.tip-trigger::after{
+    content: "I am a CSS tooltip!";
+    position: absolute;
+    top: 10%;
+    left: 600px;
+    border-radius: 20px;
+    background: #7953d2;
+    padding: 15px 15px;
+    opacity: 0;
+}
+.tip-trigger:hover::after{
+    opacity: 1;
+}
+form{
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+margin: auto;
+margin-top: 20px;
+    margin-top: 30px;
+    width: 400px;
+}
+form input{
+    height: 50px;
+    border:2px solid grey;
+    border-radius: 5px;
+    padding: 0px 20px;
+}
+form input:focus{
+    outline: none;
+    border: 2px solid #6941c6;
+}
+footer{
+    padding: 30px 30px;
+    text-align: center;
+    background: #17152c;
+    color: white;
+}
+footer p::before{
+    content: "♥";
+    color: #7953d2;
+}
